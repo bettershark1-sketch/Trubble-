@@ -1,0 +1,6 @@
+{
+  "name": "Trubble",
+  "description": "Trubble by NotLuvvix — sleek Obsidian Black & Titanium Grey Liquid Glass music streaming app powered by YouTube Music InnerTube, synced lyrics, and Media3 ExoPlayer background playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
