@@ -1,217 +1,240 @@
 <div align="center">
-  <h1>Trubble</h1>
-  <p><strong>Music Beyond Limits</strong></p>
-  <p>A lightweight, ad-free, high-performance Android music streaming and offline audio player built with Kotlin, Jetpack Compose, and Media3 ExoPlayer.</p>
 
-  <p>
-    <a href="https://github.com/deepakmalviya78533-star/Trubble/releases/latest">
-      <img src="https://img.shields.io/badge/Download-Latest_APK-6366F1?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" />
-    </a>
-    <a href="https://github.com/deepakmalviya78533-star/Trubble/releases">
-      <img src="https://img.shields.io/github/v/release/deepakmalviya78533-star/Trubble?style=for-the-badge&color=818CF8&label=Version" alt="Latest Release" />
-    </a>
-    <img src="https://img.shields.io/badge/Android-8.0%2B-121216?style=for-the-badge&logo=android&logoColor=6366F1" alt="Android 8.0+" />
-    <img src="https://img.shields.io/badge/License-MIT-121216?style=for-the-badge&logo=open-source-initiative&logoColor=818CF8" alt="License" />
-  </p>
+<img src="assets/Trubble_logo_wordmark.png" alt="Trubble" width="520">
+
+### A sleek, fast and feature-packed Android music player
+
+Endless discovery, smart autoplay, offline listening and a studio-grade audio engine, wrapped in a dark, animated, Material 3 interface.
+
+[![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84?logo=android&logoColor=white)](#download--install)
+[![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)](#tech-stack)
+[![Release](https://img.shields.io/github/v/release/bettershark1-sketch/Trubble-?color=34D399&label=Latest%20release)](../../releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/bettershark1-sketch/Trubble-/total?color=34D399&label=Downloads)](../../releases)
+[![License](https://img.shields.io/badge/License-GPLv3-blue)](#license)
+
+[**Download**](../../releases/latest) · [**Key Features**](#key-features) · [**Screenshots**](#screenshots) · [**Build**](#build-from-source) · [**FAQ**](#faq--troubleshooting)
+
 </div>
 
 ---
 
-## Table of Contents
+## About
 
-1. [About Trubble](#about-trubble)
-2. [Key Features](#key-features)
-3. [System Requirements](#system-requirements)
-4. [Installation & Updating](#installation--updating)
-5. [How to Use Trubble (Complete Guide)](#how-to-use-trubble-complete-guide)
-6. [Permissions & Privacy](#permissions--privacy)
-7. [Troubleshooting & FAQ](#troubleshooting--faq)
-8. [Tech Stack](#tech-stack)
-9. [Copyright, Trademarks & DMCA Disclaimer](#copyright-trademarks--dmca-disclaimer)
-10. [License](#license)
-11. [Support & Bug Reports](#support--bug-reports)
+**Trubble** is a modern music player for Android built with Kotlin and Jetpack Compose. Open the app and the Home screen is already full of trending songs, fresh releases and mixes picked for you. Tap a song and it starts playing within about a second. When it ends, smart autoplay keeps the music going with songs that actually fit, not just the rest of your search results.
 
----
+Everything is designed to feel smooth: fluid animations, a dark graphite theme with a green accent, a rich Now Playing screen, and full control from the notification and lock screen.
 
-## About Trubble
-
-**Trubble** is a modern Android music application designed for smooth, uninterrupted listening on both flagship and budget smartphones (2GB–3GB RAM). Styled in an **Obsidian AMOLED Black (`#09090B`)** and **Titanium Silver Grey (`#D4D4D8`)** Liquid Glass theme, Trubble streams full-length audio via **YouTube Music InnerTube** and **NewPipeExtractor**, plus automatic local device audio playback.
+> **Name idea:** *Treble* + *Bubble*. The logo is a metallic **T** with a live sound-wave running through it.
 
 ---
 
 ## Key Features
 
-- **Full-Length Catalog & Playback:** Fetches discovery feeds, charts, new releases, radio queues, and search results via **YouTube Music InnerTube** with **NewPipeExtractor** stream resolution.
-- **Zero-Login Instant Sync:** Automatically assigns a persistent device session backed by Firebase Realtime Database (with offline caching) to save your Liked Songs, Playlists, Recently Played history, and exact playback resume position.
-- **Dynamic Cover-Art Backdrop:** Extracts dominant colors from the active track's artwork to create a smooth, GPU-friendly color-adaptive glow behind the player.
-- **Time-Synced Lyrics:** Real-time auto-scrolling `.lrc` lyrics powered by **LRCLIB** with YouTube Music native lyrics fallback and tap-to-seek support.
-- **Automatic Local Audio Scanner:** Detects and organizes `.mp3`, `.m4a`, `.wav`, `.flac`, `.aac`, and `.ogg` files stored on your phone for offline listening.
-- **Pro Audio Suite:** Includes Equalizer presets, Crossfade (`0–12s`), Playback Speed (`0.5x–2.0x`), 1-tap **Slowed + Reverb**, and a **Sleep Timer** with a smooth 10-second volume fade-out.
-- **Smart Auto-Play & Song Radio:** Generates a continuous queue of similar tracks automatically so your music never stops.
-- **60FPS Low-End Optimization:** Built around a single shared `ExoPlayer` instance, isolated seekbar recomposition, downsampled Coil image caching, and lightweight GPU animations.
+### Discover
+- **Endless Home feed** that never runs out. Scroll and new shelves keep loading (trending charts, new releases, moods and genres, quick picks, top artists).
+- **Hero banner carousel** with Trending Now, Made for You and New Releases.
+- **Moods and Genres** tiles to jump straight into Chill, Workout, Romance, Party, Focus and more.
+- **Pull to refresh** to reload your mixes.
+- **Powerful search** with live suggestions for songs, albums, artists and playlists.
+
+### Playback
+- **Fast start**: streams are resolved in parallel, cached and pre-loaded for the next tracks.
+- **Smart autoplay**: after you play a song, Trubble builds a varied radio of similar songs, more from the same artist and a few discoveries from your taste, without repeating what you just heard.
+- **Queue control**: Play next, Add to queue, reorder and remove.
+- **Crossfade**, gapless-style transitions and a **sleep timer**.
+- **Background playback** with a media notification, lock-screen controls and Bluetooth/headset buttons (Previous, Play/Pause, Next).
+
+### Audio Lab
+- **Equalizer** with custom presets and **bass boost**.
+- **Loudness normalization** so every song plays at a similar volume.
+- **Mono and spatial audio** options and a configurable signal path.
+- **Streaming quality** selection for Wi-Fi and mobile data.
+
+### Offline
+- **Download songs** and play them with no internet.
+- **Parallel chunked downloads** with live speed and progress, a background download queue and automatic resume.
+- **Offline library** with the real size on your device.
+
+### Your library
+- **Likes and playlists**, plus recently played.
+- **Listening summary** with your listening time and plays.
+- **Local music** support for audio stored on your phone.
+
+### Design
+- **Dark graphite theme** with a green accent, large artwork and rounded cards.
+- **Dynamic colors from album art** on the Now Playing screen.
+- **Animations everywhere**: staggered list entrances, shared transitions, spring mini-player, animated equalizer, press feedback and haptics.
+- Respects Android's *Remove animations* accessibility setting.
+
+### Under the hood
+- Parallel, self-healing **stream resolver** that automatically recovers from expired links.
+- Smart caching (feed, search, stream URLs) for instant loading and low data use.
+- Built-in **Stream Debug Log** to see exactly what happened when a song does not play.
+- **No account and no ads.**
 
 ---
 
-## System Requirements
+## Screenshots
 
-| Requirement | Minimum Supported |
-| :--- | :--- |
-| **Operating System** | Android 8.0 (Oreo / API 26) or higher |
-| **RAM** | 2 GB minimum (optimized for low-end devices) |
-| **Storage** | ~40 MB free internal storage |
-| **Internet** | Required for online streaming, search, and lyrics (not needed for Local Audio) |
+| Home | Now Playing | Library |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/home.png" width="240"> | <img src="docs/screenshots/now-playing.png" width="240"> | <img src="docs/screenshots/library.png" width="240"> |
 
----
+| Search | Audio Lab | Downloads |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/search.png" width="240"> | <img src="docs/screenshots/audio-lab.png" width="240"> | <img src="docs/screenshots/downloads.png" width="240"> |
 
-## Installation & Updating
-
-### Fresh Install
-1. Open the [**Latest Release**](https://github.com/deepakmalviya78533-star/Trubble/releases/latest) page on your Android phone.
-2. Under **Assets**, tap `Trubble.apk` to download it.
-3. Open your phone's **Files / Downloads** app and tap `Trubble.apk`.
-4. If Android asks for permission, tap **Settings** → enable **Allow from this source** (Install Unknown Apps), then go back and tap **Install**.
-5. Once installed, open **Trubble** and start listening immediately.
-
-### How to Update
-- Download the newer `Trubble.apk` from Releases and install it directly over your existing app. Your Liked Songs, Playlists, and Settings will remain intact—no need to uninstall first.
+> Add your screenshots to `docs/screenshots/` with the file names above.
 
 ---
 
-## How to Use Trubble (Complete Guide)
+## Download & Install
 
-### 1. First Launch (No Sign-Up Needed)
-- Open the app. You do not need to enter an email, password, or OTP.
-- On launch, Trubble automatically links your device to sync your library and playback state.
-- When prompted, tap **Allow** for **Notifications** (so playback controls show on your lock screen) and **Music & Audio** (if you want to play offline files stored on your phone).
+1. Go to the [**Releases**](../../releases/latest) page and download `Trubble.apk`.
+2. Open the file on your phone. If Android asks, allow **Install unknown apps** for your browser or file manager.
+3. Tap **Install** and open Trubble.
 
-### 2. Discovering & Searching Music
-- **Quick Filters & Moods:** Use the category pills (`All`, `Music`, `Bollywood`, `Punjabi`, `Lo-Fi`, etc.) to switch vibes instantly. Every section automatically filters duplicates so tracks don't repeat.
-- **Smart Search:** Open the **Search** tab, type any song name, artist, album, or playlist, and tap a track to start playing immediately. When the search bar is empty, browse curated genres and moods.
+**Requirements:** Android 7.0 (API 24) or newer, an internet connection for streaming.
 
-### 3. Player Controls & Gestures
-- **Open Full Player:** Tap the floating **Mini Player** bar at the bottom to expand into the full Now Playing screen.
-- **Swipe to Skip:** Swipe **left or right** directly on the album cover art (or on the floating Mini Player) to jump to the Next or Previous track.
-- **Double-Tap to Like:** Double-tap the album cover art to add or remove the track from your **Liked Songs**.
-- **Minimize Player:** Swipe down on the Now Playing screen or tap the top-left chevron arrow.
-- **Playback Modes:** Use the bottom icons to toggle **Shuffle**, **Repeat Off / Repeat All / Repeat One**, and view or reorder your **Up Next Queue**.
-
-### 4. Using Synced Lyrics
-- While a song is playing, tap the **Lyrics** button on the Now Playing screen.
-- Lyrics scroll automatically in sync with the audio.
-- **Tap any line** in the lyrics view to jump the song straight to that exact timestamp.
-
-### 5. Song Radio, Equalizer, Speed & Sleep Timer
-Open the **3-dot menu (`⋮`)** on the Now Playing screen or go to **Settings** to access pro controls:
-- **Go to Song Radio:** Replaces the upcoming queue with tracks matching the mood and genre of the current song.
-- **Equalizer:** Pick from built-in sound presets (Bass Boost, Pop, Rock, Vocal, Flat) to match your earphones or speaker.
-- **Speed & Slowed + Reverb:** Adjust playback speed between `0.5x` and `2.0x`, or toggle **Slowed + Reverb** in a single tap.
-- **Crossfade:** Blend the end of one track smoothly into the start of the next (`0` to `12` seconds).
-- **Sleep Timer:** Choose a preset (`5m` to `60m`), a custom time, or **End of Song**. Audio volume gently fades out over the final 10 seconds before pausing automatically.
-- **Car / Focus Mode:** Switch to oversized, high-contrast Play/Pause/Next buttons for effortless control while traveling or at night.
-- **Share Song Card:** Export a clean Obsidian-Indigo artwork card of your current song to share on WhatsApp Status or Instagram Stories.
-
-### 6. Playing Local Phone Audio (Offline)
-1. Go to the **Library** tab and select **Local Audio**.
-2. Grant the **Music & Audio / Storage** permission when asked.
-3. Trubble automatically scans your device using Android `MediaStore` (skipping short notification tones under 15 seconds) and lists all your offline audio files.
-4. Pull down to refresh anytime you download new `.mp3` or audio files to your phone. Local tracks work 100% offline with full queue, shuffle, and equalizer support.
-
-### 7. Creating Custom Playlists
-- Open the **Library** tab and tap **`+` (Create Playlist)**.
-- Give your playlist a name and add songs from any track's `⋮` menu (**Add to Playlist**).
-- All your **Liked Songs** and custom playlists are saved locally and backed up automatically to your device profile.
+> **Updating or "App not installed"?** An old build signed with a different key must be uninstalled first (your settings will reset). Builds signed with the same key update in place.
 
 ---
 
-## Permissions & Privacy
+## How it works
 
-Trubble requests only the permissions required for core playback and device features:
+Trubble does not host or store any music. It reads public metadata and audio stream links from YouTube Music's web interface on your device, and plays them with Android's Media3 player.
 
-| Permission | Purpose | Required? |
-| :--- | :--- | :--- |
-| `INTERNET` / `ACCESS_NETWORK_STATE` | Streaming music, fetching metadata/lyrics, and syncing library | Yes |
-| `FOREGROUND_SERVICE_MEDIA_PLAYBACK` | Keeps music playing when the screen is off or you switch apps | Yes |
-| `READ_MEDIA_AUDIO` (Android 13+) / `READ_EXTERNAL_STORAGE` (Android 12 & below) | Scans and plays offline audio files stored locally on your device | Optional (only for Local Audio) |
-| `POST_NOTIFICATIONS` (Android 13+) | Displays lock-screen media controls and optional music reminders | Optional |
+```
+ Search / Home feed ──▶ YouTube Music InnerTube API ──▶ tracks, albums, artists
+                                      │
+ Play a song ──▶ Stream resolver (several clients race in parallel + NewPipe Extractor fallback)
+                                      │
+                         first valid audio stream wins
+                                      │
+              Media3 ExoPlayer ──▶ audio effects (EQ, bass, loudness, spatial)
+                                      │
+                MediaSession ──▶ notification · lock screen · headset controls
+```
 
-### Data & Privacy Note
-- **No Personal Account Data:** Trubble does not ask for your name, email address, phone number, or passwords.
-- **Device Sync Storage:** To preserve your playlists, liked tracks, and resume state across sessions, Trubble stores a device-scoped identifier, basic device/network metadata, and your app library inside Firebase Realtime Database.
-- **Local Files Stay Local:** Offline audio files scanned via `MediaStore` are played strictly on-device and are never uploaded to any server.
+### Tech stack
 
----
-
-## Troubleshooting & FAQ
-
-- **A song fails to play or shows a retry error:**
-  Check your internet connection and tap **Retry**. Trubble automatically switches across multiple stream resolvers if a source is temporarily throttled. If a track is region-restricted, try another version from Search.
-- **Playback stops when the screen turns off:**
-  Go to your phone's **Settings → Apps → Trubble → Battery** and select **Unrestricted** (or disable Battery Optimization / Background Freeze on ColorOS, MIUI, Realme UI, and OneUI devices).
-- **Local songs are not showing up:**
-  Open **Library → Local Audio**, make sure the audio permission is granted, and pull down to refresh. Audio clips shorter than 15 seconds (like ringtones or WhatsApp voice notes) are filtered out automatically.
-- **Notifications are not appearing:**
-  Ensure notifications are enabled in both **Trubble Settings** and Android **App Info → Notifications**.
-- **"App not installed" error during APK install:**
-  Make sure you have at least 100 MB of free storage and that "Install Unknown Apps" is allowed. If installing a build signed with a different key, uninstall the older test build first.
+| Area | Technology |
+|---|---|
+| Language / UI | Kotlin, Jetpack Compose, Material 3 |
+| Playback | AndroidX Media3 (ExoPlayer, MediaSession, HLS) |
+| Networking | OkHttp, kotlinx.serialization, Jsoup |
+| Stream extraction | YouTube Music InnerTube + [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor) |
+| Images | Coil |
+| Concurrency | Kotlin Coroutines and Flow |
+| Min / Target SDK | 24 / 36 |
 
 ---
 
-## Tech Stack
+## Build from source
 
-- **Language & UI:** Kotlin, Jetpack Compose, Material 3
-- **Media Engine:** AndroidX Media3 (`ExoPlayer`)
-- **Networking & Async:** OkHttp, Retrofit, Kotlin Coroutines & Flow
-- **Streaming & Metadata:** YouTube Music InnerTube API + NewPipeExtractor v0.26.5
-- **Lyrics:** LRCLIB Synced Lyrics API
-- **Sync & Persistence:** Firebase Realtime Database (with disk persistence), Jetpack DataStore
-- **Graphics & Background Work:** Coil, AndroidX Palette API, AndroidX WorkManager
+**Prerequisites:** Android Studio (latest stable), JDK 17, Android SDK 36.
+
+```bash
+git clone https://github.com/bettershark1-sketch/Trubble-.git
+cd Trubble-
+./gradlew assembleDebug
+```
+
+The APK is created at `app/build/outputs/apk/debug/app-debug.apk`.
+
+**Release build with your own key:**
+
+```bash
+keytool -genkey -v -keystore my-upload-key.jks -alias upload -keyalg RSA -keysize 2048 -validity 10000
+
+KEYSTORE_PATH=/path/to/my-upload-key.jks \
+STORE_PASSWORD=*** KEY_ALIAS=upload KEY_PASSWORD=*** \
+./gradlew :app:assembleRelease
+```
+
+Never commit your keystore or passwords.
+
+**Build without Android Studio:** push the repository to GitHub and run the **Build APK** workflow from the *Actions* tab. Your APK appears under *Artifacts*.
 
 ---
 
-## Copyright, Trademarks & DMCA Disclaimer
+## FAQ / Troubleshooting
 
-### 1. Application Copyright
-Copyright © 2026 **Trubble**. All original source code, UI layouts, custom branding, and the Trubble logo created for this project are owned by the project author and governed by the repository's [License](#license).
+**A song does not play and I see "Sign in to confirm you're not a bot".**
+YouTube sometimes blocks an IP address (common on cloud servers, VPNs and some shared networks). Switch between Wi-Fi and mobile data, turn off your VPN and try again. Open *Settings → Audio Sources & Providers → View Stream Debug Log* to see the exact reason.
 
-### 2. Third-Party Media & Content Disclaimer
-- **No Hosted Content:** Trubble does **not** host, upload, store, cache on external servers, or distribute any copyrighted audio files, music tracks, album artwork, or lyrics.
-- **Real-Time Public APIs:** All streamed audio, metadata, and lyrics are fetched directly on the user's device in real time from publicly accessible third-party services.
-- **Educational & Personal Use:** This software is developed strictly for personal, non-commercial, and educational use. Users are responsible for complying with the Terms of Service of any third-party platforms and the applicable copyright laws in their region.
+**Songs take long to start.**
+Use a faster connection, and keep the app updated. Trubble pre-loads upcoming tracks, so the first song may take a moment longer than the following ones.
 
-### 3. Trademarks Notice
-- **YouTube** and **YouTube Music** are registered trademarks of Google LLC.
-- **Android** and **Firebase** are trademarks of Google LLC.
-- Trubble is an independent project and is **not** affiliated with, endorsed by, sponsored by, or officially connected to YouTube or Google LLC in any way. All third-party product names, logos, and brands remain the property of their respective owners.
+**A download stays at 0% or fails.**
+Check your free storage and connection, then use *Retry* on the item in Downloads. The failed item shows the reason.
 
-### 4. DMCA & Takedown Policy
-Because Trubble does not host or store any copyrighted media files on its own servers, copyright takedown requests for specific songs, videos, or lyrics should be directed to the original content host (such as YouTube or LRCLIB).
-If you are a copyright holder and believe any asset, code, or branding hosted directly inside this GitHub repository infringes your rights, please open an issue or contact the maintainer at `YOUR_SUPPORT_EMAIL@example.com` with full details, and the material will be reviewed and removed promptly.
+**The notification buttons do nothing.**
+Update to the latest release and make sure battery optimization is not restricting Trubble (*Settings → Apps → Trubble → Battery → Unrestricted*).
+
+**Is Trubble on the Play Store?**
+No. Trubble is distributed through GitHub Releases.
+
+---
+
+## Roadmap
+
+- [x] Endless Home feed, banners and mixes
+- [x] Smart autoplay
+- [x] Offline downloads with a parallel downloader
+- [x] Equalizer, bass boost and loudness normalization
+- [ ] Synced lyrics screen
+- [ ] Home-screen widgets
+- [ ] Listening stats / yearly Wrapped with shareable cards
+- [ ] Library backup and restore
+- [ ] In-app update checker
+- [ ] Android Auto support
+
+Have an idea? [Open a feature request](../../issues/new).
+
+---
+
+## Disclaimer
+
+Trubble is an **independent, unofficial** project. It is **not affiliated with, endorsed by or sponsored by YouTube, Google or any music label or artist.** All trademarks and content belong to their respective owners.
+
+Trubble does not host, upload or distribute any music. Streams and metadata come from third-party sources and may stop working or change at any time. Using such services may be subject to their Terms of Service. You are responsible for how you use this app. Download songs only for **personal, offline listening** when you have the right to, and do not share or sell them. This project is provided for **educational and personal use**.
+
+If you are a rights holder and have a concern, please [open an issue](../../issues).
+
+---
+
+## Contributing
+
+Contributions are welcome.
+
+1. Fork the repository and create a branch: `git checkout -b feature/my-feature`
+2. Make your changes and make sure `./gradlew assembleDebug` passes.
+3. Commit, push and open a Pull Request describing what you changed and why.
+
+When reporting a bug, please include your Android version, device model, steps to reproduce, and the copied **Stream Debug Log** if the problem is about playback.
 
 ---
 
 ## License
 
-This project is licensed under the **MIT License** — you are free to use, study, and modify the original codebase with proper attribution, subject to the license terms.
+Trubble is released under the **GNU General Public License v3.0**, because it uses GPL-licensed components (NewPipeExtractor). See [`LICENSE`](LICENSE) for the full text.
 
-```text
-MIT License
+---
 
-Copyright (c) 2026 Trubble
+## Acknowledgements
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+- [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor) by TeamNewPipe
+- [AndroidX Media3](https://developer.android.com/media/media3) and Jetpack Compose by Google
+- [OkHttp](https://square.github.io/okhttp/), [Coil](https://coil-kt.github.io/coil/), [Jsoup](https://jsoup.org/) and [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization)
+- [LRCLib](https://lrclib.net) for synced lyrics data (when lyrics are enabled)
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+---
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+<div align="center">
+
+**Made with ♥ by [NotLuvvix](https://github.com/bettershark1-sketch)**
+
+If you like Trubble, give the repo a ⭐. It really helps!
+
+</div>
