@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/Trubble_logo_wordmark.png" alt="Trubble" width="520">
+<img src="Trubble_logo_1024_square_no_corners.png" alt="Trubble" width="520">
 
 ### A sleek, fast and feature-packed Android music player
 
